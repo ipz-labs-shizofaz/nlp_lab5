@@ -1,0 +1,2369 @@
+[
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Mercedes-Benz",
+    "model": "S-Class",
+    "year": 2023,
+    "price_usd": 124500,
+    "url": "https://auto.ria.com/auto_mercedes_benz_s_class_39477549.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Mercedes-Benz",
+    "model": "S-Class",
+    "year": 2013,
+    "price_usd": 39000,
+    "url": "https://auto.ria.com/auto_mercedes_benz_s_class_39685523.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Volkswagen",
+    "model": "Passat",
+    "year": 2001,
+    "price_usd": 5099,
+    "url": "https://auto.ria.com/auto_volkswagen_passat_38327925.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Audi",
+    "model": "A4",
+    "year": 2021,
+    "price_usd": 27000,
+    "url": "https://auto.ria.com/auto_audi_a4_39712156.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Audi",
+    "model": "A4",
+    "year": 2022,
+    "price_usd": 39690,
+    "url": "https://auto.ria.com/auto_audi_a4_39679603.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Audi",
+    "model": "A4",
+    "year": 2014,
+    "price_usd": 13000,
+    "url": "https://auto.ria.com/auto_audi_a4_39657271.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Toyota",
+    "model": "Camry",
+    "year": 2021,
+    "price_usd": 26000,
+    "url": "https://auto.ria.com/auto_toyota_camry_39710519.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "BMW",
+    "model": "5 Series",
+    "year": 2020,
+    "price_usd": 43500,
+    "url": "https://auto.ria.com/auto_bmw_5_series_39642742.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Audi",
+    "model": "A4",
+    "year": 2017,
+    "price_usd": 18900,
+    "url": "https://auto.ria.com/auto_audi_a4_39700661.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Toyota",
+    "model": "Camry",
+    "year": 2023,
+    "price_usd": 37700,
+    "url": "https://auto.ria.com/auto_toyota_camry_39539230.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Audi",
+    "model": "A4",
+    "year": 2012,
+    "price_usd": 9250,
+    "url": "https://auto.ria.com/auto_audi_a4_39684130.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Audi",
+    "model": "A6",
+    "year": 2016,
+    "price_usd": 23900,
+    "url": "https://auto.ria.com/auto_audi_a6_39553094.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Mercedes-Benz",
+    "model": "E-Class",
+    "year": 2021,
+    "price_usd": 49400,
+    "url": "https://auto.ria.com/auto_mercedes_benz_e_class_39600250.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Audi",
+    "model": "A6",
+    "year": 2015,
+    "price_usd": 21500,
+    "url": "https://auto.ria.com/auto_audi_a6_36574818.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "BMW",
+    "model": "3 Series",
+    "year": 2022,
+    "price_usd": 41500,
+    "url": "https://auto.ria.com/auto_bmw_3_series_39264073.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "BMW",
+    "model": "3 Series",
+    "year": 2015,
+    "price_usd": 13500,
+    "url": "https://auto.ria.com/auto_bmw_3_series_39676365.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Mercedes-Benz",
+    "model": "C-Class",
+    "year": 2025,
+    "price_usd": 49500,
+    "url": "https://auto.ria.com/auto_mercedes_benz_c_class_39605028.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Mercedes-Benz",
+    "model": "C-Class",
+    "year": 2016,
+    "price_usd": 19000,
+    "url": "https://auto.ria.com/auto_mercedes_benz_c_class_39636231.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Mercedes-Benz",
+    "model": "C-Class",
+    "year": 2013,
+    "price_usd": 10500,
+    "url": "https://auto.ria.com/auto_mercedes_benz_c_class_39705758.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Mercedes-Benz",
+    "model": "E-Class",
+    "year": 2011,
+    "price_usd": 11900,
+    "url": "https://auto.ria.com/auto_mercedes_benz_e_class_39648584.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Mercedes-Benz",
+    "model": "C-Class",
+    "year": 2019,
+    "price_usd": 32500,
+    "url": "https://auto.ria.com/auto_mercedes_benz_c_class_39704643.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Mercedes-Benz",
+    "model": "C-Class",
+    "year": 2014,
+    "price_usd": 19500,
+    "url": "https://auto.ria.com/auto_mercedes_benz_c_class_39559204.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Toyota",
+    "model": "Camry",
+    "year": 2020,
+    "price_usd": 22900,
+    "url": "https://auto.ria.com/auto_toyota_camry_39707452.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Tesla",
+    "model": "Model 3",
+    "year": 2019,
+    "price_usd": 19800,
+    "url": "https://auto.ria.com/auto_tesla_model_3_39705536.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Audi",
+    "model": "A8",
+    "year": 2011,
+    "price_usd": 13000,
+    "url": "https://auto.ria.com/auto_audi_a8_39573847.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Toyota",
+    "model": "Camry",
+    "year": 2007,
+    "price_usd": 6999,
+    "url": "https://auto.ria.com/auto_toyota_camry_39694625.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Kia",
+    "model": "Optima",
+    "year": 2016,
+    "price_usd": 9300,
+    "url": "https://auto.ria.com/auto_kia_optima_39711859.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "BMW",
+    "model": "5 Series",
+    "year": 2019,
+    "price_usd": 26000,
+    "url": "https://auto.ria.com/auto_bmw_5_series_39707075.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Tesla",
+    "model": "Model 3",
+    "year": 2024,
+    "price_usd": 30499,
+    "url": "https://auto.ria.com/auto_tesla_model_3_38873460.html"
+  },
+  {
+    "source": "autoria",
+    "category": "sedan",
+    "brand": "Tesla",
+    "model": "Model 3",
+    "year": 2023,
+    "price_usd": 26000,
+    "url": "https://auto.ria.com/auto_tesla_model_3_38446691.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "ВАЗ",
+    "model": "1119 Калина",
+    "year": 2007,
+    "price_usd": 3300,
+    "url": "https://auto.ria.com/auto_vaz_lada_1119_kalina_39709759.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "year": 2015,
+    "price_usd": 12000,
+    "url": "https://auto.ria.com/auto_volkswagen_golf_39603358.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "year": 2014,
+    "price_usd": 11500,
+    "url": "https://auto.ria.com/auto_volkswagen_golf_39565339.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Mazda",
+    "model": "3",
+    "year": 2015,
+    "price_usd": 11800,
+    "url": "https://auto.ria.com/auto_mazda_3_39689511.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "year": 2002,
+    "price_usd": 3350,
+    "url": "https://auto.ria.com/auto_volkswagen_golf_39683178.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Nissan",
+    "model": "Leaf",
+    "year": 2024,
+    "price_usd": 22100,
+    "url": "https://auto.ria.com/auto_nissan_leaf_39622766.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Nissan",
+    "model": "Leaf",
+    "year": 2020,
+    "price_usd": 13500,
+    "url": "https://auto.ria.com/auto_nissan_leaf_39598713.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Nissan",
+    "model": "Leaf",
+    "year": 2014,
+    "price_usd": 6850,
+    "url": "https://auto.ria.com/auto_nissan_leaf_38201098.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Nissan",
+    "model": "Leaf",
+    "year": 2015,
+    "price_usd": 6300,
+    "url": "https://auto.ria.com/auto_nissan_leaf_39709390.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Mazda",
+    "model": "3",
+    "year": 2009,
+    "price_usd": 6499,
+    "url": "https://auto.ria.com/auto_mazda_3_39693980.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Renault",
+    "model": "19",
+    "year": 1995,
+    "price_usd": 1150,
+    "url": "https://auto.ria.com/auto_renault_19_39709533.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Skoda",
+    "model": "Fabia",
+    "year": 2016,
+    "price_usd": 6500,
+    "url": "https://auto.ria.com/auto_skoda_fabia_39668839.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Nissan",
+    "model": "Leaf",
+    "year": 2015,
+    "price_usd": 6500,
+    "url": "https://auto.ria.com/auto_nissan_leaf_39186565.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Citroen",
+    "model": "C4",
+    "year": 2011,
+    "price_usd": 8000,
+    "url": "https://auto.ria.com/auto_citroen_c4_39671603.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Chevrolet",
+    "model": "Volt",
+    "year": 2015,
+    "price_usd": 12500,
+    "url": "https://auto.ria.com/auto_chevrolet_volt_39701209.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Audi",
+    "model": "A3",
+    "year": 2014,
+    "price_usd": 16500,
+    "url": "https://auto.ria.com/auto_audi_a3_39580827.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Ford",
+    "model": "Fiesta",
+    "year": 2016,
+    "price_usd": 10150,
+    "url": "https://auto.ria.com/auto_ford_fiesta_39674870.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Hyundai",
+    "model": "i30",
+    "year": 2021,
+    "price_usd": 16000,
+    "url": "https://auto.ria.com/auto_hyundai_i30_39627298.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Toyota",
+    "model": "Prius",
+    "year": 2024,
+    "price_usd": 24900,
+    "url": "https://auto.ria.com/auto_toyota_prius_39471110.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Chevrolet",
+    "model": "Volt",
+    "year": 2014,
+    "price_usd": 12500,
+    "url": "https://auto.ria.com/auto_chevrolet_volt_39700296.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Honda",
+    "model": "Civic",
+    "year": 2019,
+    "price_usd": 17900,
+    "url": "https://auto.ria.com/auto_honda_civic_39651380.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Hyundai",
+    "model": "i30",
+    "year": 2009,
+    "price_usd": 4699,
+    "url": "https://auto.ria.com/auto_hyundai_i30_39679630.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "MINI",
+    "model": "Countryman",
+    "year": 2019,
+    "price_usd": 19900,
+    "url": "https://auto.ria.com/auto_mini_countryman_39502645.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "BMW",
+    "model": "I3",
+    "year": 2020,
+    "price_usd": 17800,
+    "url": "https://auto.ria.com/auto_bmw_i3_39634397.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Volkswagen",
+    "model": "Golf GTI",
+    "year": 2016,
+    "price_usd": 15500,
+    "url": "https://auto.ria.com/auto_volkswagen_golf_gti_39633886.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "year": 2018,
+    "price_usd": 12600,
+    "url": "https://auto.ria.com/auto_volkswagen_golf_39615355.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Mazda",
+    "model": "3",
+    "year": 2018,
+    "price_usd": 15000,
+    "url": "https://auto.ria.com/auto_mazda_3_39607931.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Audi",
+    "model": "A3",
+    "year": 2016,
+    "price_usd": 17499,
+    "url": "https://auto.ria.com/auto_audi_a3_39585185.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "MINI",
+    "model": "Cooper",
+    "year": 2014,
+    "price_usd": 10999,
+    "url": "https://auto.ria.com/auto_mini_cooper_39702429.html"
+  },
+  {
+    "source": "autoria",
+    "category": "hatchback",
+    "brand": "Volkswagen",
+    "model": "Golf GTI",
+    "year": 2016,
+    "price_usd": 16000,
+    "url": "https://auto.ria.com/auto_volkswagen_golf_gti_38379026.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "BMW",
+    "model": "X5",
+    "year": 2015,
+    "price_usd": 23700,
+    "url": "https://auto.ria.com/auto_bmw_x5_39673629.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "BMW",
+    "model": "X5",
+    "year": 2024,
+    "price_usd": 115000,
+    "url": "https://auto.ria.com/auto_bmw_x5_39546465.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Volkswagen",
+    "model": "Tiguan",
+    "year": 2014,
+    "price_usd": 10950,
+    "url": "https://auto.ria.com/auto_volkswagen_tiguan_39692912.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Volkswagen",
+    "model": "Tiguan",
+    "year": 2025,
+    "price_usd": 50999,
+    "url": "https://auto.ria.com/auto_volkswagen_tiguan_39711725.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Audi",
+    "model": "Q5",
+    "year": 2023,
+    "price_usd": 38500,
+    "url": "https://auto.ria.com/auto_audi_q5_39686772.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Audi",
+    "model": "Q5",
+    "year": 2017,
+    "price_usd": 25900,
+    "url": "https://auto.ria.com/auto_audi_q5_39563657.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "BMW",
+    "model": "X5",
+    "year": 2014,
+    "price_usd": 25000,
+    "url": "https://auto.ria.com/auto_bmw_x5_39131666.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Volkswagen",
+    "model": "Tiguan",
+    "year": 2020,
+    "price_usd": 29750,
+    "url": "https://auto.ria.com/auto_volkswagen_tiguan_39352896.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Audi",
+    "model": "Q5",
+    "year": 2018,
+    "price_usd": 21900,
+    "url": "https://auto.ria.com/auto_audi_q5_39590160.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Audi",
+    "model": "Q5",
+    "year": 2017,
+    "price_usd": 24800,
+    "url": "https://auto.ria.com/auto_audi_q5_39652392.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "BMW",
+    "model": "X5",
+    "year": 2021,
+    "price_usd": 53000,
+    "url": "https://auto.ria.com/auto_bmw_x5_38746859.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Audi",
+    "model": "Q5",
+    "year": 2017,
+    "price_usd": 17399,
+    "url": "https://auto.ria.com/auto_audi_q5_39712641.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Audi",
+    "model": "Q5",
+    "year": 2018,
+    "price_usd": 25900,
+    "url": "https://auto.ria.com/auto_audi_q5_39711201.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Volkswagen",
+    "model": "Tiguan",
+    "year": 2020,
+    "price_usd": 26547,
+    "url": "https://auto.ria.com/auto_volkswagen_tiguan_39508750.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "BMW",
+    "model": "X5",
+    "year": 2020,
+    "price_usd": 60500,
+    "url": "https://auto.ria.com/auto_bmw_x5_39696428.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Audi",
+    "model": "Q7",
+    "year": 2017,
+    "price_usd": 26850,
+    "url": "https://auto.ria.com/auto_audi_q7_39709485.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Audi",
+    "model": "Q5",
+    "year": 2014,
+    "price_usd": 15500,
+    "url": "https://auto.ria.com/auto_audi_q5_39670280.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "BMW",
+    "model": "X5",
+    "year": 2013,
+    "price_usd": 30000,
+    "url": "https://auto.ria.com/auto_bmw_x5_38580546.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Mercedes-Benz",
+    "model": "GLE-Class",
+    "year": 2021,
+    "price_usd": 48500,
+    "url": "https://auto.ria.com/auto_mercedes_benz_gle_class_39658046.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "BMW",
+    "model": "X5",
+    "year": 2013,
+    "price_usd": 30000,
+    "url": "https://auto.ria.com/auto_bmw_x5_39569635.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Audi",
+    "model": "Q5",
+    "year": 2016,
+    "price_usd": 16300,
+    "url": "https://auto.ria.com/auto_audi_q5_39660371.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Mercedes-Benz",
+    "model": "GLE-Class",
+    "year": 2025,
+    "price_usd": 127500,
+    "url": "https://auto.ria.com/auto_mercedes_benz_gle_class_39711679.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Audi",
+    "model": "Q5",
+    "year": 2017,
+    "price_usd": 16450,
+    "url": "https://auto.ria.com/auto_audi_q5_39690661.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Toyota",
+    "model": "Land Cruiser",
+    "year": 2023,
+    "price_usd": 85000,
+    "url": "https://auto.ria.com/auto_toyota_land_cruiser_39553786.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Kia",
+    "model": "Niro",
+    "year": 2021,
+    "price_usd": 20817,
+    "url": "https://auto.ria.com/auto_kia_niro_39359863.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "BMW",
+    "model": "X5 M",
+    "year": 2020,
+    "price_usd": 73500,
+    "url": "https://auto.ria.com/auto_bmw_x5_m_38803840.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Tesla",
+    "model": "Model Y",
+    "year": 2024,
+    "price_usd": 32300,
+    "url": "https://auto.ria.com/auto_tesla_model_y_39578332.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Tesla",
+    "model": "Model Y",
+    "year": 2020,
+    "price_usd": 22000,
+    "url": "https://auto.ria.com/auto_tesla_model_y_39619721.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Tesla",
+    "model": "Model Y",
+    "year": 2022,
+    "price_usd": 27000,
+    "url": "https://auto.ria.com/auto_tesla_model_y_39705667.html"
+  },
+  {
+    "source": "autoria",
+    "category": "suv_crossover",
+    "brand": "Hyundai",
+    "model": "Tucson",
+    "year": 2020,
+    "price_usd": 19200,
+    "url": "https://auto.ria.com/auto_hyundai_tucson_39705643.html"
+  },
+  {
+    "source": "rst",
+    "category": "sedan",
+    "brand": "Tesla",
+    "model": "Model S Playd",
+    "year": 2013,
+    "price_usd": 12500,
+    "url": "https://rst.ua/ukr/oldcars/tesla/models/tesla_models_15330808.html"
+  },
+  {
+    "source": "rst",
+    "category": "sedan",
+    "brand": "Volkswagen",
+    "model": "Passat",
+    "year": 2013,
+    "price_usd": 2500,
+    "url": "https://rst.ua/ukr/oldcars/volkswagen/passat/volkswagen_passat_15334344.html"
+  },
+  {
+    "source": "rst",
+    "category": "sedan",
+    "brand": "Audi",
+    "model": "100",
+    "year": 1989,
+    "price_usd": 3600,
+    "url": "https://rst.ua/ukr/oldcars/audi/100/audi_100_15332761.html"
+  },
+  {
+    "source": "rst",
+    "category": "sedan",
+    "brand": "Tesla",
+    "model": "Model S",
+    "year": 2013,
+    "price_usd": 12000,
+    "url": "https://rst.ua/ukr/oldcars/tesla/models/tesla_models_15329981.html"
+  },
+  {
+    "source": "rst",
+    "category": "sedan",
+    "brand": "Kia",
+    "model": "Stinger",
+    "year": 2017,
+    "price_usd": 19999,
+    "url": "https://rst.ua/ukr/oldcars/kia/stinger/kia_stinger_15188793.html"
+  },
+  {
+    "source": "rst",
+    "category": "sedan",
+    "brand": "Mercedes",
+    "model": "E-Class",
+    "year": 2002,
+    "price_usd": 3450,
+    "url": "https://rst.ua/ukr/oldcars/mercedes/e-class/mercedes_e-class_15309593.html"
+  },
+  {
+    "source": "rst",
+    "category": "sedan",
+    "brand": "Bmw",
+    "model": "5-series",
+    "year": 1997,
+    "price_usd": 4200,
+    "url": "https://rst.ua/ukr/oldcars/bmw/5-series/bmw_5-series_15315964.html"
+  },
+  {
+    "source": "rst",
+    "category": "sedan",
+    "brand": "Skoda",
+    "model": "Octavia",
+    "year": 2002,
+    "price_usd": 3950,
+    "url": "https://rst.ua/ukr/oldcars/skoda/octavia/skoda_octavia_15330940.html"
+  },
+  {
+    "source": "rst",
+    "category": "sedan",
+    "brand": "Mercedes",
+    "model": "S-Class",
+    "year": 2001,
+    "price_usd": 4850,
+    "url": "https://rst.ua/ukr/oldcars/mercedes/s-class/mercedes_s-class_15312518.html"
+  },
+  {
+    "source": "rst",
+    "category": "sedan",
+    "brand": "Toyota",
+    "model": "Camry",
+    "year": 2008,
+    "price_usd": 9850,
+    "url": "https://rst.ua/ukr/oldcars/toyota/camry/toyota_camry_15315829.html"
+  },
+  {
+    "source": "rst",
+    "category": "sedan",
+    "brand": "Toyota",
+    "model": "Avensis D-4D",
+    "year": 2008,
+    "price_usd": 8500,
+    "url": "https://rst.ua/ukr/oldcars/toyota/avensis/toyota_avensis_15328766.html"
+  },
+  {
+    "source": "rst",
+    "category": "sedan",
+    "brand": "Bmw",
+    "model": "3-series",
+    "year": 1993,
+    "price_usd": 1850,
+    "url": "https://rst.ua/ukr/oldcars/bmw/3-series/bmw_3-series_15329215.html"
+  },
+  {
+    "source": "rst",
+    "category": "sedan",
+    "brand": "Subaru",
+    "model": "Legacy",
+    "year": 2004,
+    "price_usd": 4100,
+    "url": "https://rst.ua/ukr/oldcars/subaru/legacy/subaru_legacy_15330365.html"
+  },
+  {
+    "source": "rst",
+    "category": "sedan",
+    "brand": "Mitsubishi",
+    "model": "Lancer",
+    "year": 2007,
+    "price_usd": 4650,
+    "url": "https://rst.ua/ukr/oldcars/mitsubishi/lancer/mitsubishi_lancer_15337854.html"
+  },
+  {
+    "source": "rst",
+    "category": "sedan",
+    "brand": "Volkswagen",
+    "model": "Passat",
+    "year": 1990,
+    "price_usd": 1950,
+    "url": "https://rst.ua/ukr/oldcars/volkswagen/passat/volkswagen_passat_15331929.html"
+  },
+  {
+    "source": "rst",
+    "category": "sedan",
+    "brand": "Daewoo",
+    "model": "Lanos",
+    "year": 2008,
+    "price_usd": 2250,
+    "url": "https://rst.ua/ukr/oldcars/daewoo/lanos/daewoo_lanos_15319358.html"
+  },
+  {
+    "source": "rst",
+    "category": "sedan",
+    "brand": "Bmw",
+    "model": "3-series",
+    "year": 2015,
+    "price_usd": 16500,
+    "url": "https://rst.ua/ukr/oldcars/bmw/3-series/bmw_3-series_15334749.html"
+  },
+  {
+    "source": "rst",
+    "category": "sedan",
+    "brand": "Hyundai",
+    "model": "Elantra Style",
+    "year": 2021,
+    "price_usd": 19500,
+    "url": "https://rst.ua/ukr/oldcars/hyundai/elantra/hyundai_elantra_15330262.html"
+  },
+  {
+    "source": "rst",
+    "category": "sedan",
+    "brand": "Volkswagen",
+    "model": "Passat",
+    "year": 2000,
+    "price_usd": 3800,
+    "url": "https://rst.ua/ukr/oldcars/volkswagen/passat/volkswagen_passat_15334616.html"
+  },
+  {
+    "source": "rst",
+    "category": "sedan",
+    "brand": "Volkswagen",
+    "model": "Jetta",
+    "year": 2014,
+    "price_usd": 8000,
+    "url": "https://rst.ua/ukr/oldcars/volkswagen/jetta/volkswagen_jetta_15329526.html"
+  },
+  {
+    "source": "rst",
+    "category": "hatchback",
+    "brand": "Nissan",
+    "model": "Leaf",
+    "year": 2011,
+    "price_usd": 4500,
+    "url": "https://rst.ua/ukr/oldcars/nissan/leaf/nissan_leaf_15336136.html"
+  },
+  {
+    "source": "rst",
+    "category": "hatchback",
+    "brand": "Hyundai",
+    "model": "Getz",
+    "year": 2008,
+    "price_usd": 6500,
+    "url": "https://rst.ua/ukr/oldcars/hyundai/getz/hyundai_getz_15334607.html"
+  },
+  {
+    "source": "rst",
+    "category": "hatchback",
+    "brand": "Ford",
+    "model": "Fiesta",
+    "year": 2016,
+    "price_usd": 9800,
+    "url": "https://rst.ua/ukr/oldcars/ford/fiesta/ford_fiesta_15334730.html"
+  },
+  {
+    "source": "rst",
+    "category": "hatchback",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "year": 2010,
+    "price_usd": 6750,
+    "url": "https://rst.ua/ukr/oldcars/volkswagen/golf/volkswagen_golf_15334107.html"
+  },
+  {
+    "source": "rst",
+    "category": "hatchback",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "year": 2009,
+    "price_usd": 7800,
+    "url": "https://rst.ua/ukr/oldcars/volkswagen/golf/volkswagen_golf_15335162.html"
+  },
+  {
+    "source": "rst",
+    "category": "hatchback",
+    "brand": "Volkswagen",
+    "model": "Golf Trend",
+    "year": 2014,
+    "price_usd": 11900,
+    "url": "https://rst.ua/ukr/oldcars/volkswagen/golf/volkswagen_golf_15338380.html"
+  },
+  {
+    "source": "rst",
+    "category": "hatchback",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "year": 2005,
+    "price_usd": 5000,
+    "url": "https://rst.ua/ukr/oldcars/volkswagen/golf/volkswagen_golf_15327541.html"
+  },
+  {
+    "source": "rst",
+    "category": "hatchback",
+    "brand": "Volkswagen",
+    "model": "Polo",
+    "year": 2004,
+    "price_usd": 3500,
+    "url": "https://rst.ua/ukr/oldcars/volkswagen/polo/volkswagen_polo_15328677.html"
+  },
+  {
+    "source": "rst",
+    "category": "hatchback",
+    "brand": "Mitsubishi",
+    "model": "Colt",
+    "year": 2008,
+    "price_usd": 4699,
+    "url": "https://rst.ua/ukr/oldcars/mitsubishi/colt/mitsubishi_colt_15337497.html"
+  },
+  {
+    "source": "rst",
+    "category": "hatchback",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "year": 2006,
+    "price_usd": 5500,
+    "url": "https://rst.ua/ukr/oldcars/volkswagen/golf/volkswagen_golf_15193290.html"
+  },
+  {
+    "source": "rst",
+    "category": "hatchback",
+    "brand": "Renault",
+    "model": "Clio ZEN",
+    "year": 2019,
+    "price_usd": 9600,
+    "url": "https://rst.ua/ukr/oldcars/renault/clio/renault_clio_15321900.html"
+  },
+  {
+    "source": "rst",
+    "category": "hatchback",
+    "brand": "Toyota",
+    "model": "Yaris",
+    "year": 2007,
+    "price_usd": 5900,
+    "url": "https://rst.ua/ukr/oldcars/toyota/yaris/toyota_yaris_15302814.html"
+  },
+  {
+    "source": "rst",
+    "category": "hatchback",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "year": 1999,
+    "price_usd": 3950,
+    "url": "https://rst.ua/ukr/oldcars/volkswagen/golf/volkswagen_golf_15335007.html"
+  },
+  {
+    "source": "rst",
+    "category": "hatchback",
+    "brand": "Ford",
+    "model": "Fiesta",
+    "year": 2003,
+    "price_usd": 3550,
+    "url": "https://rst.ua/ukr/oldcars/ford/fiesta/ford_fiesta_15335943.html"
+  },
+  {
+    "source": "rst",
+    "category": "hatchback",
+    "brand": "Chery",
+    "model": "Amulet",
+    "year": 2006,
+    "price_usd": 800,
+    "url": "https://rst.ua/ukr/oldcars/chery/amulet/chery_amulet_15338332.html"
+  },
+  {
+    "source": "rst",
+    "category": "hatchback",
+    "brand": "Opel",
+    "model": "Corsa",
+    "year": 2012,
+    "price_usd": 7000,
+    "url": "https://rst.ua/ukr/oldcars/opel/corsa/opel_corsa_15331453.html"
+  },
+  {
+    "source": "rst",
+    "category": "suv_crossover",
+    "brand": "Porsche",
+    "model": "Cayenne",
+    "year": 2007,
+    "price_usd": 6200,
+    "url": "https://rst.ua/ukr/oldcars/porsche/cayenne/porsche_cayenne_15333201.html"
+  },
+  {
+    "source": "rst",
+    "category": "suv_crossover",
+    "brand": "Subaru",
+    "model": "Tribeca",
+    "year": 2007,
+    "price_usd": 7000,
+    "url": "https://rst.ua/ukr/oldcars/subaru/tribeca/subaru_tribeca_14825303.html"
+  },
+  {
+    "source": "rst",
+    "category": "suv_crossover",
+    "brand": "Porsche",
+    "model": "Cayenne",
+    "year": 2004,
+    "price_usd": 5200,
+    "url": "https://rst.ua/ukr/oldcars/porsche/cayenne/porsche_cayenne_15336793.html"
+  },
+  {
+    "source": "rst",
+    "category": "suv_crossover",
+    "brand": "Lexus",
+    "model": "LX",
+    "year": 2017,
+    "price_usd": 67000,
+    "url": "https://rst.ua/ukr/oldcars/lexus/lx/lexus_lx_15304582.html"
+  },
+  {
+    "source": "rst",
+    "category": "suv_crossover",
+    "brand": "Porsche",
+    "model": "Macan",
+    "year": 2021,
+    "price_usd": 58000,
+    "url": "https://rst.ua/ukr/oldcars/porsche/macan/porsche_macan_15335911.html"
+  },
+  {
+    "source": "rst",
+    "category": "suv_crossover",
+    "brand": "Nissan",
+    "model": "Rogue SV",
+    "year": 2018,
+    "price_usd": 15500,
+    "url": "https://rst.ua/ukr/oldcars/nissan/rogue/nissan_rogue_15324314.html"
+  },
+  {
+    "source": "rst",
+    "category": "suv_crossover",
+    "brand": "Suzuki",
+    "model": "Grand Vitara",
+    "year": 2008,
+    "price_usd": 6450,
+    "url": "https://rst.ua/ukr/oldcars/suzuki/grandvitara/suzuki_grandvitara_15330293.html"
+  },
+  {
+    "source": "rst",
+    "category": "suv_crossover",
+    "brand": "Bmw",
+    "model": "X5",
+    "year": 2013,
+    "price_usd": 30000,
+    "url": "https://rst.ua/ukr/oldcars/bmw/x5/bmw_x5_15339149.html"
+  },
+  {
+    "source": "rst",
+    "category": "suv_crossover",
+    "brand": "Hyundai",
+    "model": "Tucson",
+    "year": 2007,
+    "price_usd": 6950,
+    "url": "https://rst.ua/ukr/oldcars/hyundai/tucson/hyundai_tucson_15336433.html"
+  },
+  {
+    "source": "rst",
+    "category": "suv_crossover",
+    "brand": "Tesla",
+    "model": "Model X 75D",
+    "year": 2016,
+    "price_usd": 18500,
+    "url": "https://rst.ua/ukr/oldcars/tesla/modelx/tesla_modelx_15328652.html"
+  },
+  {
+    "source": "rst",
+    "category": "suv_crossover",
+    "brand": "Renault",
+    "model": "Kadjar ZEN",
+    "year": 2017,
+    "price_usd": 15400,
+    "url": "https://rst.ua/ukr/oldcars/renault/kadjar/renault_kadjar_15339187.html"
+  },
+  {
+    "source": "rst",
+    "category": "suv_crossover",
+    "brand": "Mitsubishi",
+    "model": "Outlander",
+    "year": 2014,
+    "price_usd": 12000,
+    "url": "https://rst.ua/ukr/oldcars/mitsubishi/outlander/mitsubishi_outlander_15321767.html"
+  },
+  {
+    "source": "rst",
+    "category": "suv_crossover",
+    "brand": "Mercedes",
+    "model": "ML-Class",
+    "year": 2010,
+    "price_usd": 12000,
+    "url": "https://rst.ua/ukr/oldcars/mercedes/ml/mercedes_ml_15332523.html"
+  },
+  {
+    "source": "rst",
+    "category": "suv_crossover",
+    "brand": "Renault",
+    "model": "Koleos Bose",
+    "year": 2013,
+    "price_usd": 12700,
+    "url": "https://rst.ua/ukr/oldcars/renault/koleos/renault_koleos_15302911.html"
+  },
+  {
+    "source": "rst",
+    "category": "suv_crossover",
+    "brand": "Dacia",
+    "model": "Duster LAUREATE",
+    "year": 2020,
+    "price_usd": 17500,
+    "url": "https://rst.ua/ukr/oldcars/dacia/duster/dacia_duster_15294309.html"
+  },
+  {
+    "source": "rst",
+    "category": "suv_crossover",
+    "brand": "Mitsubishi",
+    "model": "Outlander",
+    "year": 2017,
+    "price_usd": 15999,
+    "url": "https://rst.ua/ukr/oldcars/mitsubishi/outlander/mitsubishi_outlander_15333639.html"
+  },
+  {
+    "source": "rst",
+    "category": "suv_crossover",
+    "brand": "Toyota",
+    "model": "Prado",
+    "year": 2014,
+    "price_usd": 23000,
+    "url": "https://rst.ua/ukr/oldcars/toyota/prado/toyota_prado_15257150.html"
+  },
+  {
+    "source": "rst",
+    "category": "suv_crossover",
+    "brand": "Mercedes",
+    "model": "GL-Class",
+    "year": 2006,
+    "price_usd": 7999,
+    "url": "https://rst.ua/ukr/oldcars/mercedes/gl/mercedes_gl_15337073.html"
+  },
+  {
+    "source": "rst",
+    "category": "suv_crossover",
+    "brand": "Dacia",
+    "model": "Duster LAUREATE",
+    "year": 2021,
+    "price_usd": 16500,
+    "url": "https://rst.ua/ukr/oldcars/dacia/duster/dacia_duster_15293896.html"
+  },
+  {
+    "source": "rst",
+    "category": "suv_crossover",
+    "brand": "Renault",
+    "model": "Kadjar",
+    "year": 2020,
+    "price_usd": 16000,
+    "url": "https://rst.ua/ukr/oldcars/renault/kadjar/renault_kadjar_15337866.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Unknown",
+    "model": "Iнша",
+    "year": 2005,
+    "price_usd": 1699,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-deo-lanos-ID102jWt.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Победа",
+    "model": "M-20 Победа",
+    "year": 1950,
+    "price_usd": 5000,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/pobeda-avto-1950-r-m-20-IDYU8P0.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Bmw",
+    "model": "5 серія",
+    "year": 1989,
+    "price_usd": 2500,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/bmw-530d-m57-e34-ID10fT0F.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Заз",
+    "model": "1103 Slavuta",
+    "year": 2007,
+    "price_usd": 919,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/zaz-1100307-2007-roku-1-2-obm-dviguna-po-teh-pasportu-ID102foj.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Hyundai",
+    "model": "Accent",
+    "year": 2008,
+    "price_usd": 4750,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/hyundai-accent-avtomat-2008-1-4-gaz-benzin-ID109CmI.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Daewoo",
+    "model": "Lanos (Sens)",
+    "year": 2007,
+    "price_usd": 3150,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/daewoo-lanos-komplektatsya-se-ID103gbk.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Bmw",
+    "model": "3 серія",
+    "year": 2015,
+    "price_usd": 3300,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/bmw-3-series-328i-2015-ID106J7d.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Нісан",
+    "model": "Almera Classic",
+    "year": 2011,
+    "price_usd": 4400,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/nsan-almera-2011-r-1-6-ben-ID10de2x.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Bmw",
+    "model": "3 серія",
+    "year": 2021,
+    "price_usd": 49500,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/bmw-m340i-2021-roku-ID10ddYO.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Mitsubishi",
+    "model": "Galant",
+    "year": 2009,
+    "price_usd": 5300,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/mitsubishi-galant-2009-ID104vO2.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Audi",
+    "model": "A6",
+    "year": 2009,
+    "price_usd": 8000,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/audi-a6-c6-quatro-2-8fsi-dlya-zsu-ID10g9gd.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Renault",
+    "model": "Megane",
+    "year": 2004,
+    "price_usd": 3900,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-renault-megane-2004-akpp-ID10cgth.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Aydi",
+    "model": "100",
+    "year": 1991,
+    "price_usd": 1650,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-aydi-100-2-8-ID10dgYN.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Skoda",
+    "model": "Superb",
+    "year": 2006,
+    "price_usd": 2900,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/skoda-superb-1-9-dzel-ID108LYm.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Bmw",
+    "model": "7 серія",
+    "year": 2001,
+    "price_usd": 4800,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/bmw-7-series-e65-4-4-bmw-740i-ID10fCdJ.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Ваз",
+    "model": "21104",
+    "year": 2005,
+    "price_usd": 999,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/vaz-2110-1-6-16v-benzin-2005-rk-IDZUnIx.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Audi",
+    "model": "A4",
+    "year": 2017,
+    "price_usd": 2750,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/audi-a4-2017-premium-IDVOYNX.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Nissan",
+    "model": "Almera",
+    "year": 1997,
+    "price_usd": 1200,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/nissan-almera-prodam-ID10g9cN.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Шевроле",
+    "model": "Lacetti",
+    "year": 2006,
+    "price_usd": 5000,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/shevrole-lachetti-2006-g-v-ID10g9dW.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Mercedes-Benz",
+    "model": "220",
+    "year": 2003,
+    "price_usd": 7500,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/mercedes-benz-e220-w211-2-2diz-ID10g9ge.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Mitsubishi",
+    "model": "Lancer",
+    "year": 2006,
+    "price_usd": 3500,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/v-prodazhu-mitsubishi-lancer-ix-2-0-gaz-benz-avtomat-ID106mSZ.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Мазда",
+    "model": "6",
+    "year": 2013,
+    "price_usd": 12000,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-mazda-6-gj-2013-2-5-ID10e1M4.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Ваз",
+    "model": "2110",
+    "year": 2008,
+    "price_usd": 1200,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/vaz-2110-lada-zhigul-ID10g9t4.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Audi",
+    "model": "A6",
+    "year": 1998,
+    "price_usd": 2800,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-avto-audi-a6-2-4l-avtomat-gaz-benzin-sv-pohav-IDZtU9o.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Bmw",
+    "model": "5 серія",
+    "year": 2018,
+    "price_usd": 37500,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/bmw-g30-530d-3-0-dizel-IDXWNyi.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Unknown",
+    "model": "5 серія",
+    "year": 2018,
+    "price_usd": 33,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-bmw-g30-540-2018-zadn-priv-138-000-km-m5-look-v-horoshomu-stan-ID10ePdM.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Toyota",
+    "model": "Camry",
+    "year": 2007,
+    "price_usd": 6300,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/toyota-camry-40-3-5-gaz-benzin-ID10fTB2.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Audi",
+    "model": "A4",
+    "year": 2014,
+    "price_usd": 13000,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/audi-a4-premium-s-line-quattro-ID10amue.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Audi",
+    "model": "A6",
+    "year": 2001,
+    "price_usd": 3000,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-audi-a6-c5-2-5-turbo-dizel-avtomat-ID10dOV1.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Срочно",
+    "model": "Lanos (Sens)",
+    "year": 2008,
+    "price_usd": 2000,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/srochno-prodam-lanos-2008r-gaz-benz-ID10dESK.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Toyota",
+    "model": "Camry",
+    "year": 2021,
+    "price_usd": 31000,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-toyota-camry-75-2-5-ID10euJi.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Ланос",
+    "model": "Lanos (Sens)",
+    "year": 2009,
+    "price_usd": 2850,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/lanos-2009-god-konder-gur-ID104uel.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Приора",
+    "model": "2170 Priora",
+    "year": 2008,
+    "price_usd": 2800,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/priora-2170-s-konditsonerom-z-gazom-tlki-pereoformlennya-ID10ey3Y.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Opel",
+    "model": "Omega",
+    "year": 1995,
+    "price_usd": 2400,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/opel-omega-b-1995-ID10fzrZ.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Unknown",
+    "model": "Maxima",
+    "year": 1996,
+    "price_usd": 1800,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-nsan-maksm-ID10fYvc.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Авто",
+    "model": "SuperNova",
+    "year": 2003,
+    "price_usd": 500,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/avto-z-probgom-nenahodu-ID10fXjc.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Форд",
+    "model": "Sierra",
+    "year": 1988,
+    "price_usd": 1250,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/ford-s-pereoformleniem-ID10fRQV.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Ниссан",
+    "model": "Maxima",
+    "year": 2002,
+    "price_usd": 1300,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/nissan-maksima-a33-3-0-akpp-IDZszTQ.html"
+  },
+  {
+    "source": "olx",
+    "category": "sedan",
+    "brand": "Ford",
+    "model": "Fusion",
+    "year": 2015,
+    "price_usd": 11500,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-ford-fusion-titanium-2-0-ecoboost-2015-roku-ID10dEAV.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Гольф",
+    "model": "Golf",
+    "year": 1998,
+    "price_usd": 3200,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/golf-4-benzin-konditsoner-tsentralniy-zamok-ID10fzzv.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Мазда",
+    "model": "3",
+    "year": 2004,
+    "price_usd": 3500,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/mazda-3-2004-god-ID10fr83.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Seat",
+    "model": "Leon",
+    "year": 2008,
+    "price_usd": 5600,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-seat-leon-IDW5K6n.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "year": 2015,
+    "price_usd": 2700,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/volkswagen-golf-s-2015-ID106Js4.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Ford",
+    "model": "Focus",
+    "year": 2013,
+    "price_usd": 6900,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/ford-focus-electric-na-garant-ID106FeN.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Opel",
+    "model": "Astra",
+    "year": 2011,
+    "price_usd": 4200,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-opel-astra-h-ID10dFPn.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Peugeot",
+    "model": "206",
+    "year": 2005,
+    "price_usd": 2550,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/peugeot-206-2005-rk-benzin-1-4-avtomat-pereoformlennya-ID10eqWD.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Unknown",
+    "model": "Getz",
+    "year": 2008,
+    "price_usd": 6500,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-gets-1-4-mehanika-42t-probega-ID10dFH4.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Прода",
+    "model": "Vectra",
+    "year": 1997,
+    "price_usd": 2400,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/proda-opel-vektra-b-2-0-IDXDHc3.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "year": 2014,
+    "price_usd": 10900,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/volkswagen-golf-2014-ID106IRX.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Unknown",
+    "model": "Golf",
+    "year": 2012,
+    "price_usd": 5850,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-avto-sv-pohav-ID10ewcz.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Таврия",
+    "model": "Таврія",
+    "year": 1994,
+    "price_usd": 500,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/tavriya-zaz-1102-sel-i-poehal-pereoformlenie-ID108rET.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Skoda",
+    "model": "Octavia",
+    "year": 2006,
+    "price_usd": 6436,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/skoda-oktavia-a5-1-9-tdi-akp-2006-pik-280000-grn-ID10dFky.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Срочно",
+    "model": "1103 Slavuta",
+    "year": 2006,
+    "price_usd": 550,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/srochno-prodam-slavutu-ID109npV.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Peugeot",
+    "model": "307",
+    "year": 2007,
+    "price_usd": 4499,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/peugeot-307-2007-roku-doglyanute-avto-vkladen-ne-potrebu-ID10bUUm.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Unknown",
+    "model": "Prius",
+    "year": 2016,
+    "price_usd": 11400,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-toyota-aqva-gbrid-IDWJILY.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Unknown",
+    "model": "A2",
+    "year": 2001,
+    "price_usd": 2500,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-audi-a2-1-4tdi-ne-rasstamozhennaya-IDZPDmB.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Unknown",
+    "model": "Fiesta",
+    "year": 2015,
+    "price_usd": 6600,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-ford-fsta-IDZO8yg.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Mercedes",
+    "model": "A серия",
+    "year": 2001,
+    "price_usd": 919,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/mercedes-a-clas-1-7-cdi-automatic-ID109cET.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Шевроле",
+    "model": "Lacetti",
+    "year": 2006,
+    "price_usd": 2400,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/shevrole-lachet-v-garnomu-stan-ID10ew1e.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Хюндай",
+    "model": "Getz",
+    "year": 2006,
+    "price_usd": 5800,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/hyunday-gets-1-4-avtomat-ID109BPC.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Opel",
+    "model": "Corsa",
+    "year": 2010,
+    "price_usd": 5999,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodayu-svoyu-avtvku-opel-corsa-ID10brbF.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Hyunday",
+    "model": "ioniq",
+    "year": 2019,
+    "price_usd": 14500,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/hyunday-ionic-ultimate-elektro-38-kw-IDZHvQM.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Peugeot",
+    "model": "1007",
+    "year": 2005,
+    "price_usd": 4000,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-peugeot-1007-ID10fGuy.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Шевроле",
+    "model": "Volt",
+    "year": 2015,
+    "price_usd": 13200,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/shevrole-volt-2015-ID10aJFu.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "year": 2011,
+    "price_usd": 7900,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-volkswagen-golf-2011-rk-mozhliva-rozstrochka-kredit-obmn-ID10a2Rj.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Opel",
+    "model": "Astra",
+    "year": 1998,
+    "price_usd": 1650,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/opel-astra-g-ID10boaz.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Opel",
+    "model": "Vectra",
+    "year": 2004,
+    "price_usd": 3800,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/opel-vectra-s-2-2-obem-dviguna-ID10dynL.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Хендай",
+    "model": "Getz",
+    "year": 2006,
+    "price_usd": 5700,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/henday-gets-v-idealnom-sostoyanii-ID10eFma.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Ваз",
+    "model": "2110",
+    "year": 2005,
+    "price_usd": 550,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-vaz-2110-benzin-ID10dEWP.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Ваз",
+    "model": "2112",
+    "year": 2005,
+    "price_usd": 1200,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/vaz-2112-1-6-v16-ID1045O5.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Unknown",
+    "model": "Rio (Pride)",
+    "year": 2005,
+    "price_usd": 2700,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-ka-ro-v-garnomu-stan-ID105ntR.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Hyundai",
+    "model": "Matrix",
+    "year": 2007,
+    "price_usd": 4500,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-hyundai-matrix-2007-r-ID102e22.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Ваз",
+    "model": "21099",
+    "year": 1999,
+    "price_usd": 1650,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/vaz-21099-1999r-ID109ZVV.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Unknown",
+    "model": "Kadett",
+    "year": 1990,
+    "price_usd": 799,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-opel-cadet-v-horoshomu-stan-ID10d8hs.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Рено",
+    "model": "21",
+    "year": 1989,
+    "price_usd": 275,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-reno-21-1989-ID10fv45.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Mitsubishi",
+    "model": "Colt",
+    "year": 2002,
+    "price_usd": 3999,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/mitsubishi-colt-1-3-ID10aYhk.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Lada",
+    "model": "2109",
+    "year": 1991,
+    "price_usd": 689,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/vaz-lada-2109-1-6-ID102dtF.html"
+  },
+  {
+    "source": "olx",
+    "category": "hatchback",
+    "brand": "Unknown",
+    "model": "i30",
+    "year": 2007,
+    "price_usd": 4500,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-hunday-30-gaz-benzin-obmn-ID10fxkb.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Nissan",
+    "model": "Terrano",
+    "year": 2000,
+    "price_usd": 3500,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/nissan-terrano-ll-2000-ID10eBv5.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Kia",
+    "model": "Sorento",
+    "year": 2003,
+    "price_usd": 3550,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/kia-sorento-2-5-dizel-mehanika-44-ID10cHtA.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Mazda",
+    "model": "CX-5",
+    "year": 2017,
+    "price_usd": 19700,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/mazda-cx5-2017-ID105Z90.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Toyota",
+    "model": "RAV 4",
+    "year": 2022,
+    "price_usd": 19500,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/toyota-rav4-limited-2022-ID106JkV.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Mercedes-Benz",
+    "model": "gls",
+    "year": 2017,
+    "price_usd": 11850,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/mercedes-benz-gls-gls-550-2017-ID106JdX.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Rower",
+    "model": "Freelander",
+    "year": 2004,
+    "price_usd": 3850,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/lend-rover-frlender-land-rower-freelander-tdi-2-0-prodam-ID10chjX.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Kia",
+    "model": "Niro",
+    "year": 2023,
+    "price_usd": 12900,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/kia-niro-ev-wave-2023-ID106JbX.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Chery",
+    "model": "Tiggo",
+    "year": 2018,
+    "price_usd": 7800,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-chery-tiggo-3-IDYWrV0.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Авто",
+    "model": "Santa FE",
+    "year": 2009,
+    "price_usd": 6600,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/avto-dlya-vyskovih-hyundai-santa-fe-2-2d-IDZbAIn.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Mitsubishi",
+    "model": "Outlander",
+    "year": 2007,
+    "price_usd": 7400,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/mitsubishi-outlander-xl-2007rk-dizel-4-4-ID10g6Fx.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Benz",
+    "model": "gle",
+    "year": 2015,
+    "price_usd": 29500,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/mercedes-benz-gle-w-166-3-0-diesel-ID10awfR.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Nissan",
+    "model": "Juke",
+    "year": 2011,
+    "price_usd": 9700,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/nissan-juke-2011-r-v-1-6-benzin-mkpp-ID108e8E.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Hyundai",
+    "model": "Santa FE",
+    "year": 2006,
+    "price_usd": 8100,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/hyundai-santa-fe-2-2-IDZHxub.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Volkswagen",
+    "model": "Tiguan",
+    "year": 2015,
+    "price_usd": 13200,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/volkswagen-tiguan-16-ID10dSS4.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Unknown",
+    "model": "Pajero",
+    "year": 2003,
+    "price_usd": 4022,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-mashinku-na-povnomu-hodu-sv-pohav-ID10dmEF.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Ford",
+    "model": "Escape",
+    "year": 2017,
+    "price_usd": 13500,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/ford-escape-2017-g-v-2-5-benzin-ford-eskeyp-ID10f90z.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Volkswagen",
+    "model": "Tiguan",
+    "year": 2016,
+    "price_usd": 12999,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/volkswagen-tiguan-2016-ID10ebBC.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Нісан",
+    "model": "X-Trail",
+    "year": 2006,
+    "price_usd": 3100,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/nsan-htreyl-2-2td-IDZZ8wk.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Volkswagen",
+    "model": "Tiguan",
+    "year": 2016,
+    "price_usd": 13800,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/volkswagen-tiguan-2016-ID10ddVj.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Nissan",
+    "model": "X-Trail",
+    "year": 2011,
+    "price_usd": 12800,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-avto-nissan-x-trail-2011-t-32fl-u-maksimalny-komplektats-columbia-gaz-benzin-2-49-l-avtomat-probg-190-tis-km-ID10fiuD.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Vw",
+    "model": "Touareg",
+    "year": 2021,
+    "price_usd": 59900,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/vw-touareg-r-line-3-0-v6-tfsi-IDZLeFy.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Ваз",
+    "model": "21213",
+    "year": 2006,
+    "price_usd": 3000,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/niva-vaz-21213-2006r-v-IDZAWk2.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Hyundai",
+    "model": "Tucson",
+    "year": 2021,
+    "price_usd": 19000,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/avtomobl-hyundai-tucson-2021-roku-2-0-2wd-IDTu0HE.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Škoda",
+    "model": "Kodiaq",
+    "year": 2018,
+    "price_usd": 31000,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/koda-kodiaq-sportline-ID10dF8D.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Електромобіль",
+    "model": "Інша",
+    "year": 2021,
+    "price_usd": 6400,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/elektromobl-tesla-model-y-2021-povniy-privd-IDZqOEB.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Авто",
+    "model": "Land Cruiser Prado 150",
+    "year": 2015,
+    "price_usd": 15000,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/avto-z-s-land-cruiser-prado-ID10g9g9.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Mitsubishi",
+    "model": "Pajero",
+    "year": 2007,
+    "price_usd": 10499,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/mitsubishi-pajero-2007-gaz-benzin-kamera-avtozapusk-7-msts-ID101LR0.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Kia",
+    "model": "Sorento",
+    "year": 2012,
+    "price_usd": 12999,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/kia-sorento-2012-dizel-ID10epnB.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Таурег",
+    "model": "Touareg",
+    "year": 2006,
+    "price_usd": 5200,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/taureg-3l-turbo-dizel-raketa-2006-rk-ID106uST.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Unknown",
+    "model": "Escape",
+    "year": 2013,
+    "price_usd": 10000,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-ford-eskeyp-ID10g9gt.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Bmw",
+    "model": "X5",
+    "year": 2005,
+    "price_usd": 7000,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodayu-bmw-x5-3-0d-ID10g9xu.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Hyundai",
+    "model": "Tucson",
+    "year": 2023,
+    "price_usd": 23000,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/hyundai-tucson-4wd-ID10g9wW.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Chevrolet",
+    "model": "Інша",
+    "year": 2022,
+    "price_usd": 23200,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/chevrolet-bolt-euv-premier-sport-2022-IDZrUhI.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Honda",
+    "model": "HR-V",
+    "year": 2003,
+    "price_usd": 3900,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-honda-hr-v-2003-IDZVuWc.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Авто",
+    "model": "Model X",
+    "year": 2017,
+    "price_usd": 30000,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/avto-v-rozstrochku-model-x-ID10e1if.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Ford",
+    "model": "Escape",
+    "year": 2014,
+    "price_usd": 11400,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/ford-escape-2014-ID10ddmn.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Unknown",
+    "model": "Journey",
+    "year": 2020,
+    "price_usd": 12600,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-avtomobl-dodzh-ID10feUa.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Ford",
+    "model": "Escape",
+    "year": 2016,
+    "price_usd": 10500,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/ford-escape-2016-ID10f8vT.html"
+  },
+  {
+    "source": "olx",
+    "category": "suv_crossover",
+    "brand": "Nissan",
+    "model": "X-Trail",
+    "year": 2007,
+    "price_usd": 6206,
+    "url": "https://www.olx.ua/d/uk/obyavlenie/nissan-x-trail-2007-ID10fhAk.html"
+  }
+]
